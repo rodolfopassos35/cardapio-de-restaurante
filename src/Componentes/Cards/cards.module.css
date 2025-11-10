@@ -1,0 +1,39 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    background: #fff;
+    transition: transform 0.2s;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.imagem {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.textoCard {
+    flex: 1;
+    font-size: 14px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.categoriasCard {
+    color: goldenrod;
+}
+
+.preco {
+    margin-top: 0.5rem;
+    font-weight: bold;
+    color: #c0392b;
+}

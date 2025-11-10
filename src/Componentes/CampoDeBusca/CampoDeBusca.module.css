@@ -1,0 +1,25 @@
+.conteinerCampoDeBuscas {
+    position: relative;
+    display: flex;
+    align-items: center;
+    border: 2px solid gray;
+    border-radius: 50px 50px;
+    margin: 30px 0;
+}
+
+.icone {
+    position: absolute;
+    left: 10px;
+    width: 16px;
+    height: 16px;
+    margin-left: 5px;
+}
+
+.conteinerCampoDeBuscas input {
+    padding-left: 32px;
+    height: 36px;
+    border: 1px solid #ccc;
+    border-radius: 50px;
+    border-style: none;
+    width: 100%;
+}

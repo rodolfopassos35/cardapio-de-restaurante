@@ -1,0 +1,66 @@
+.cardapioContainer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.botoesCategorias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.titulo {
+    text-align: center;
+    margin: 30px 0 20px;
+    font-size: 3rem;
+    font-family: "Dancing Script", cursive;
+    color: goldenrod;
+}
+
+/* Grid padrão */
+.containerCards {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* Caso especial: exatamente 5 itens */
+.cincoItens {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* Força os dois últimos a ocupar colunas específicas */
+.cincoItens> :nth-child(4) {
+    grid-column: 1 / 2;
+    /* fica na primeira coluna da segunda linha */
+}
+
+.cincoItens> :nth-child(5) {
+    grid-column: 2 / 3;
+    /* fica na segunda coluna da segunda linha */
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+
+    .containerCards,
+    .cincoItens {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cincoItens> :nth-child(4),
+    .cincoItens> :nth-child(5) {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .containerCards,
+    .cincoItens {
+        grid-template-columns: 1fr;
+    }
+}
